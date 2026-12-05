@@ -1,4 +1,4 @@
-name: Reviewed Linux Tox lint
+name: Linux Tox lint
 'on':
   workflow_call: null
 permissions:
@@ -7,21 +7,14 @@ jobs:
   lint:
     name: Lint (3.${{ matrix.pyminor }}, ${{ matrix.os }})
     runs-on:
-      group: ski-ci-public-linux
-      labels: ski-kvm-public-pr
+      group: ski-ci-public-tests
+      labels: ski-kvm-public-tests
     strategy:
       fail-fast: false
       matrix:
         os:
         - ubuntu-latest
-        pyminor:
-        - '10'
-        - '11'
-        - '12'
-        - '13'
-        - 13t
-        - '14'
-        - 14t
+        pyminor: ${{ fromJSON(github.event_name == 'push' && '["13"]' || '["10","11","12","13","13t","14","14t"]') }}
       max-parallel: ${{ github.event_name == 'schedule' && 4 || 1000 }}
     env:
       TOXENV: py3${{ matrix.pyminor }}-lint
@@ -34,8 +27,12 @@ jobs:
     - name: Checkout code and tests
       uses: actions/checkout@v7
       with:
+        ref: ${{ github.sha }}
         fetch-depth: 1
         persist-credentials: false
+    - name: Verify the exact event revision
+      shell: bash
+      run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
     - name: Set up Python
       uses: actions/setup-python@v7.0.0
       with:
