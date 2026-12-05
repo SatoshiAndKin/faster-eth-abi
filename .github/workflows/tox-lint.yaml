@@ -91,7 +91,7 @@ jobs:
   linux:
     permissions:
       contents: read
-    uses: SatoshiAndKin/faster-eth-abi/.github/workflows/tox-lint-reviewed-linux.yaml@eb89c5e117f97304875d597b55c1de94c19c13cc
+    uses: ./.github/workflows/tox-lint-reviewed-linux.yaml
     needs:
     - ci_changes
     if: ${{ needs.ci_changes.outputs.run_validation == 'true' }}

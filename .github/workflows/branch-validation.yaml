@@ -1,0 +1,21 @@
+name: Branch validation
+
+on:
+  push:
+    branches: ['**']
+    paths: ['**']
+
+concurrency:
+  group: branch-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.repository == 'SatoshiAndKin/faster-eth-abi'
+    uses: ./.github/workflows/tox-reviewed-linux.yaml
+  lint:
+    if: github.repository == 'SatoshiAndKin/faster-eth-abi'
+    uses: ./.github/workflows/tox-lint-reviewed-linux.yaml
