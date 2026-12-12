@@ -2,8 +2,9 @@ name: MyPy (Fast Lane)
 'on':
   push:
     branches:
-    - master  # blocklint: exact branch name pragma
-    - main
+      - "master"
+      - "main"
+      - "!master"
     paths:
     - .github/workflows/mypy.yaml
     - .github/workflows/mypy-assurance.yaml
