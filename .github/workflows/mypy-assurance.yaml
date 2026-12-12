@@ -13,7 +13,7 @@ name: MyPy (Assurance Lane)
     - tox.ini
     - '!eth-abi-stubs/**'
   pull_request:
-    branches: [master]
+    branches: [master]  # blocklint: exact branch name pragma
     paths:
     - .github/workflows/mypy.yaml
     - .github/workflows/mypy-assurance.yaml

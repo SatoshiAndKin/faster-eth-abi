@@ -2,9 +2,9 @@ name: Branch validation
 
 on:
   pull_request:
-    branches: [master]
+    branches: [master]  # blocklint: exact branch name pragma
   push:
-    branches: ["**", "!master"]
+    branches: ["**", "!master"]  # blocklint: exact branch name pragma
     paths: ['**']
 
 concurrency:

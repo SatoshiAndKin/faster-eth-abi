@@ -2,9 +2,7 @@ name: MyPy (Fast Lane)
 'on':
   push:
     branches:
-      - "master"
-      - "main"
-      - "!master"
+    - main
     paths:
     - .github/workflows/mypy.yaml
     - .github/workflows/mypy-assurance.yaml
