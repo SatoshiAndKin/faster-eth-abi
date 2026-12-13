@@ -2,7 +2,6 @@ name: MyPy (Fast Lane)
 'on':
   push:
     branches:
-    - master  # blocklint: exact branch name pragma
     - main
     paths:
     - .github/workflows/mypy.yaml

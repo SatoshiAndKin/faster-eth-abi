@@ -2,8 +2,18 @@ name: MyPy (Assurance Lane)
 'on':
   push:
     branches:
-    - master  # blocklint: exact branch name pragma
     - main
+    paths:
+    - .github/workflows/mypy.yaml
+    - .github/workflows/mypy-assurance.yaml
+    - tests/typecheck/**.py
+    - faster_eth_abi/**
+    - setup.py
+    - pyproject.toml
+    - tox.ini
+    - '!eth-abi-stubs/**'
+  pull_request:
+    branches: [master]  # blocklint: exact branch name pragma
     paths:
     - .github/workflows/mypy.yaml
     - .github/workflows/mypy-assurance.yaml
