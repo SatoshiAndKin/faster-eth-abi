@@ -21722,7 +21722,7 @@ PyObject *CPyDef_exceptions_____str___3_ParseError_obj_____call__(PyObject *cpy_
     if (likely(PyUnicode_Check(cpy_r_r2)))
         cpy_r_r3 = cpy_r_r2;
     else {
-        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "__str__", 87, CPyStatic_exceptions___globals, "str", cpy_r_r2);
+        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "__str__", 89, CPyStatic_exceptions___globals, "str", cpy_r_r2);
         goto CPyL15;
     }
     cpy_r_r4 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pos' */
@@ -21770,7 +21770,7 @@ PyObject *CPyDef_exceptions_____str___3_ParseError_obj_____call__(PyObject *cpy_
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "__str__", 87, CPyStatic_exceptions___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "__str__", 89, CPyStatic_exceptions___globals, "str", cpy_r_r11);
         goto CPyL15;
     }
     cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* "' (column " */
@@ -21808,7 +21808,7 @@ PyObject *CPyDef_exceptions_____str___3_ParseError_obj_____call__(PyObject *cpy_
     if (likely(PyUnicode_Check(cpy_r_r22)))
         cpy_r_r23 = cpy_r_r22;
     else {
-        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "__str__", 88, CPyStatic_exceptions___globals, "str", cpy_r_r22);
+        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "__str__", 90, CPyStatic_exceptions___globals, "str", cpy_r_r22);
         goto CPyL19;
     }
     cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* "'" */
@@ -22680,7 +22680,7 @@ CPyL66: ;
     if (likely(PyDict_Check(cpy_r_r186)))
         cpy_r_r187 = cpy_r_r186;
     else {
-        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "<module>", 80, CPyStatic_exceptions___globals, "dict", cpy_r_r186);
+        CPy_TypeErrorTraceback("faster_eth_abi/exceptions.py", "<module>", 82, CPyStatic_exceptions___globals, "dict", cpy_r_r186);
         goto CPyL127;
     }
     cpy_r_r188 = cpy_r_r187;
