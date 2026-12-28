@@ -10,6 +10,7 @@ continue to work.
 """
 
 import eth_abi.exceptions
+from mypy_extensions import mypyc_attr
 
 
 class EncodingError(eth_abi.exceptions.EncodingError):
@@ -74,6 +75,8 @@ class InvalidPointer(DecodingError, eth_abi.exceptions.InvalidPointer):
     """
 
 
+# The parsimonious stub does not specify the base exception’s native layout.
+@mypyc_attr(native_class=False)
 class ParseError(eth_abi.exceptions.ParseError):
     """
     Raised when an ABI type string cannot be parsed.
