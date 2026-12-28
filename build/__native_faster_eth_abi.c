@@ -86,7 +86,7 @@ PyObject *CPyInit_faster_eth_abi____codec(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi____codec__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -489,7 +489,7 @@ CPyL9: ;
         CPy_AddTraceback("faster_eth_abi/_codec.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__codec___globals);
         goto CPyL16;
     }
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.validation' */
     cpy_r_r34 = CPyImport_ImportNative(cpy_r_r33, cpy_r_r24, cpy_r_r25, cpy_r_r26, cpy_r_r16, cpy_r_r17, cpy_r_r18, cpy_r_r31, cpy_r_r32, 0);
     CPy_DECREF(cpy_r_r31);
@@ -603,7 +603,7 @@ PyObject *CPyInit_faster_eth_abi____decoding(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi____decoding__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -4973,7 +4973,7 @@ CPyL10: ;
         CPy_AddTraceback("faster_eth_abi/_decoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__decoding___globals);
         goto CPyL46;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.exceptions' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -5025,7 +5025,7 @@ CPyL18: ;
         CPy_AddTraceback("faster_eth_abi/_decoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__decoding___globals);
         goto CPyL46;
     }
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.io' */
     cpy_r_r66 = CPyImport_ImportNative(cpy_r_r65, cpy_r_r56, cpy_r_r57, cpy_r_r58, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r63, cpy_r_r64, 0);
     CPy_DECREF(cpy_r_r63);
@@ -5088,7 +5088,7 @@ CPyL27: ;
         CPy_AddTraceback("faster_eth_abi/_decoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__decoding___globals);
         goto CPyL46;
     }
-    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.localcontext' */
     cpy_r_r93 = CPyImport_ImportNative(cpy_r_r92, cpy_r_r83, cpy_r_r84, cpy_r_r85, cpy_r_r75, cpy_r_r76, cpy_r_r77, cpy_r_r90, cpy_r_r91, 0);
     CPy_DECREF(cpy_r_r90);
@@ -5140,7 +5140,7 @@ CPyL35: ;
         CPy_AddTraceback("faster_eth_abi/_decoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__decoding___globals);
         goto CPyL46;
     }
-    cpy_r_r113 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r113 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.numeric' */
     cpy_r_r115 = CPyImport_ImportNative(cpy_r_r114, cpy_r_r105, cpy_r_r106, cpy_r_r107, cpy_r_r97, cpy_r_r98, cpy_r_r99, cpy_r_r112, cpy_r_r113, 0);
     CPy_DECREF(cpy_r_r112);
@@ -5304,7 +5304,7 @@ PyObject *CPyInit_faster_eth_abi____encoding(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi____encoding__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -14538,7 +14538,7 @@ CPyL10: ;
         CPy_AddTraceback("faster_eth_abi/_encoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__encoding___globals);
         goto CPyL56;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.exceptions' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -14590,7 +14590,7 @@ CPyL18: ;
         CPy_AddTraceback("faster_eth_abi/_encoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__encoding___globals);
         goto CPyL56;
     }
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.localcontext' */
     cpy_r_r66 = CPyImport_ImportNative(cpy_r_r65, cpy_r_r56, cpy_r_r57, cpy_r_r58, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r63, cpy_r_r64, 0);
     CPy_DECREF(cpy_r_r63);
@@ -14642,7 +14642,7 @@ CPyL26: ;
         CPy_AddTraceback("faster_eth_abi/_encoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__encoding___globals);
         goto CPyL56;
     }
-    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.numeric' */
     cpy_r_r88 = CPyImport_ImportNative(cpy_r_r87, cpy_r_r78, cpy_r_r79, cpy_r_r80, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r85, cpy_r_r86, 0);
     CPy_DECREF(cpy_r_r85);
@@ -14694,7 +14694,7 @@ CPyL34: ;
         CPy_AddTraceback("faster_eth_abi/_encoding.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__encoding___globals);
         goto CPyL56;
     }
-    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.padding' */
     cpy_r_r110 = CPyImport_ImportNative(cpy_r_r109, cpy_r_r100, cpy_r_r101, cpy_r_r102, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r107, cpy_r_r108, 0);
     CPy_DECREF(cpy_r_r107);
@@ -16016,7 +16016,7 @@ PyObject *CPyInit_faster_eth_abi____grammar(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi____grammar__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -19720,7 +19720,7 @@ CPyL12: ;
         CPy_AddTraceback("faster_eth_abi/_grammar.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__grammar___globals);
         goto CPyL96;
     }
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.exceptions' */
     cpy_r_r54 = CPyImport_ImportNative(cpy_r_r53, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r51, cpy_r_r52, 0);
     CPy_DECREF(cpy_r_r51);
@@ -20530,7 +20530,7 @@ PyObject *CPyInit_faster_eth_abi___abi(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___abi__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -20903,7 +20903,7 @@ PyObject *CPyInit_faster_eth_abi___constants(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___constants__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -21606,7 +21606,7 @@ PyObject *CPyInit_faster_eth_abi___exceptions(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___exceptions__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -24015,7 +24015,7 @@ PyObject *CPyInit_faster_eth_abi___from_type_str(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___from_type_str__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -25676,7 +25676,7 @@ CPyL10: ;
         CPy_AddTraceback("faster_eth_abi/from_type_str.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_from_type_str___globals);
         goto CPyL38;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi._grammar' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -26340,7 +26340,7 @@ PyObject *CPyInit_faster_eth_abi___io(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___io__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -27722,7 +27722,7 @@ PyObject *CPyInit_faster_eth_abi___packed(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___packed__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -28025,7 +28025,7 @@ PyObject *CPyInit_faster_eth_abi___tools(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___tools__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -28146,7 +28146,7 @@ CPyL7: ;
         CPy_AddTraceback("faster_eth_abi/tools/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_tools___globals);
         goto CPyL13;
     }
-    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.tools._strategies' */
     cpy_r_r24 = CPyImport_ImportNative(cpy_r_r23, cpy_r_r14, cpy_r_r15, cpy_r_r16, cpy_r_r6, cpy_r_r7, cpy_r_r8, cpy_r_r21, cpy_r_r22, 0);
     CPy_DECREF(cpy_r_r21);
@@ -28443,7 +28443,7 @@ PyObject *CPyInit_faster_eth_abi___tools____strategies(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___tools____strategies__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -30425,7 +30425,7 @@ CPyL11: ;
         CPy_AddTraceback("faster_eth_abi/tools/_strategies.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__strategies___globals);
         goto CPyL163;
     }
-    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi._grammar' */
     cpy_r_r45 = CPyImport_ImportNative(cpy_r_r44, cpy_r_r35, cpy_r_r36, cpy_r_r37, cpy_r_r27, cpy_r_r28, cpy_r_r29, cpy_r_r42, cpy_r_r43, 0);
     CPy_DECREF(cpy_r_r42);
@@ -30499,7 +30499,7 @@ CPyL21: ;
         CPy_AddTraceback("faster_eth_abi/tools/_strategies.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__strategies___globals);
         goto CPyL163;
     }
-    cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.numeric' */
     cpy_r_r77 = CPyImport_ImportNative(cpy_r_r76, cpy_r_r67, cpy_r_r68, cpy_r_r69, cpy_r_r59, cpy_r_r60, cpy_r_r61, cpy_r_r74, cpy_r_r75, 0);
     CPy_DECREF(cpy_r_r74);
@@ -31558,7 +31558,7 @@ PyObject *CPyInit_faster_eth_abi___utils(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___utils__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -31917,7 +31917,7 @@ PyObject *CPyInit_faster_eth_abi___utils___localcontext(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___utils___localcontext__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -32410,7 +32410,7 @@ CPyL11: ;
         CPy_AddTraceback("faster_eth_abi/utils/localcontext.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_localcontext___globals);
         goto CPyL37;
     }
-    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-darwin.so' */
+    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-314-x86_64-linux-gnu.so' */
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'faster_eth_abi.utils.numeric' */
     cpy_r_r49 = CPyImport_ImportNative(cpy_r_r48, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r31, cpy_r_r32, cpy_r_r33, cpy_r_r46, cpy_r_r47, 0);
     CPy_DECREF(cpy_r_r46);
@@ -32976,7 +32976,7 @@ PyObject *CPyInit_faster_eth_abi___utils___numeric(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___utils___numeric__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -36262,7 +36262,7 @@ PyObject *CPyInit_faster_eth_abi___utils___padding(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___utils___padding__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -36693,7 +36693,7 @@ PyObject *CPyInit_faster_eth_abi___utils___string(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___utils___string__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -37023,7 +37023,7 @@ PyObject *CPyInit_faster_eth_abi___utils___validation(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-314-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_faster_eth_abi___utils___validation__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -37428,7 +37428,7 @@ const char * const CPyLit_Str[] = {
     "\a\004args\t_registry\021get_tuple_encoder\006encode\004data\021get_tuple_decoder\006strict",
     "\b\fstream_class\bbuiltins\rTYPE_CHECKING\003Any\bIterable\005Tuple\006typing\aTypeStr",
     "\003\neth_typing\037faster_eth_abi.utils.validation\025faster_eth_abi__mypyc",
-    "\003\b__file__\026.cpython-314-darwin.so\024validate_bytes_param",
+    "\003\b__file__ .cpython-314-x86_64-linux-gnu.so\024validate_bytes_param",
     "\002\030validate_list_like_param\021big_endian_to_int",
     "\004!Tried to read 32 bytes, only got \a bytes.\016value_bit_size\ftail_decoder",
     "\004\026`tail_decoder` is None\016AssertionError\r_no_head_tail\bdecoders",

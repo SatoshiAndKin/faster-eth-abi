@@ -10,7 +10,9 @@ continue to work.
 """
 
 import eth_abi.exceptions
-from mypy_extensions import mypyc_attr
+from mypy_extensions import (
+    mypyc_attr,
+)
 
 
 class EncodingError(eth_abi.exceptions.EncodingError):
