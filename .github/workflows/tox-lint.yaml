@@ -39,6 +39,7 @@ jobs:
         - 13t
         - '14'
         - 14t
+        - '15'
       max-parallel: ${{ github.event_name == 'schedule' && 4 || 1000 }}
     env:
       TOXENV: py3${{ matrix.pyminor }}-lint
