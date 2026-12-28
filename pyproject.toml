@@ -5,11 +5,10 @@ requires = [
 	"mypy[mypyc]==2.5.0",
 	"mypy_extensions==1.2.0",
 	# for all other system configurations, cchecksum is pinned and installed with faster-eth-utils
-	"cchecksum==0.4.5; platform_system == 'Linux' and python_version == '3.14' and platform_machine == 'i686'",
+	"cchecksum==0.6.0; platform_system == 'Linux' and python_version == '3.14' and platform_machine == 'i686'",
 	# pydantic-core (installed with faster-eth-utils and eth-abi)
 	# is unable to build on Python3.14 on 32-bit Linux distros
-	"faster-eth-utils==5.3.29; python_version < '3.15' and (platform_system != 'Linux' or python_version != '3.14' or platform_machine != 'i686')",
-	"faster-eth-utils @ git+https://github.com/SatoshiAndKin/faster-eth-utils.git@088caf1cecb0740386b45784b2d7211abe07986d ; python_version >= '3.15'",
+	"faster-eth-utils @ git+https://github.com/SatoshiAndKin/faster-eth-utils.git@ad11b34f63b75347eb540e2da4e81c6762146f9b ; platform_system != 'Linux' or python_version != '3.14' or platform_machine != 'i686'",
 	"eth-abi==5.2.0; platform_system != 'Linux' or python_version != '3.14' or platform_machine != 'i686'",
 	"eth-typing==5.2.1",
 	"parsimonious==0.10.0",
@@ -149,7 +148,7 @@ name = "Removals"
 showcontent = true
 
 [tool.bumpversion]
-current_version = "5.2.31"
+current_version = "5.2.32"
 parse = """
     (?P<major>\\d+)
     \\.(?P<minor>\\d+)
