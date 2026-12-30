@@ -5,6 +5,7 @@ from concurrent.futures import (
     ThreadPoolExecutor,
 )
 import json
+import os
 from pathlib import (
     Path,
 )
@@ -43,7 +44,7 @@ def check_file(path, settings, run=subprocess.run):
 
 
 def run_checks(root, impl, suite, length, run=subprocess.run):
-    """Reject empty fixture sets and retain the existing per-length parallelism."""
+    """Check the full fixture set with independent mypy caches per worker."""
     data = tomllib.loads((root / "pyproject.toml").read_text())
     profile = data["tool"]["consumer-mypy"]
     directory = root / profile["files"].format(impl=impl, suite=suite, length=length)
@@ -52,16 +53,28 @@ def run_checks(root, impl, suite, length, run=subprocess.run):
         raise ValueError(f"No type assertion files found in {directory}")
     if length == 1:
         files.extend(root / name for name in profile.get("boundary_files", []))
-    workers = profile["workers"][str(length)]
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = pool.map(
-            lambda path: check_file(path, profile["settings"], run), files
-        )
+    available_cpus = (
+        len(os.sched_getaffinity(0))
+        if hasattr(os, "sched_getaffinity")
+        else os.cpu_count()
+    ) or 1
+    workers = min(profile["workers"][str(length)], available_cpus, len(files))
+
+    def check_lane(index):
+        settings = {
+            **profile["settings"],
+            "cache_dir": str(root / ".mypy_cache" / f"worker-{index}"),
+        }
         failed = False
-        for status, output in results:
+        for path in files[index::workers]:
+            status, output = check_file(path, settings, run)
             print(output, end="", flush=True)
             failed = failed or status != 0
-    return int(failed)
+        return failed
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        results = list(pool.map(check_lane, range(workers)))
+    return int(any(results))
 
 
 def main():
