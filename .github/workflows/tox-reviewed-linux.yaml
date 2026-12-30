@@ -11,7 +11,7 @@ jobs:
       group: ski-ci-public-tests
       labels: ski-kvm-public-tests
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         jobtype:
         - core
