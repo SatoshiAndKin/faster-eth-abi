@@ -88,6 +88,34 @@ class SampledAssertionsTests(unittest.TestCase):
                 for path, content in actual.items():
                     self.assertEqual(content, complete[path])
 
+    def test_smaller_files_preserve_every_sampled_assertion(self):
+        with workspace() as root:
+            generator.stream_cases_and_write_files(
+                "variable", "codec", sample_1_of_x=3, seed=42, lengths=[4]
+            )
+            original = {}
+            for path in root.rglob("*.py"):
+                original[path.stem] = path.read_text().removeprefix(
+                    generator.HEADER_CODEC
+                )
+                path.unlink()
+
+            generator.stream_cases_and_write_files(
+                "variable",
+                "codec",
+                sample_1_of_x=3,
+                seed=42,
+                lengths=[4],
+                assertions_per_file=2,
+            )
+            split = {}
+            for path in sorted(root.rglob("*.py")):
+                content = path.read_text().removeprefix(generator.HEADER_CODEC)
+                self.assertLessEqual(content.count("# variable case "), 2)
+                chunk, _ = path.stem.rsplit("_", 1)
+                split[chunk] = split.get(chunk, "") + content
+            self.assertEqual(split, original)
+
 
 if __name__ == "__main__":
     unittest.main()
