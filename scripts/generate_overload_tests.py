@@ -417,7 +417,10 @@ def stream_cases_and_write_files(
     sample_1_of_x: int = 1,
     seed: int = 42,
     lengths: List[int] = None,
+    assertions_per_file: int | None = None,
 ) -> int:
+    if assertions_per_file is not None and assertions_per_file < 1:
+        raise ValueError("assertions per file must be positive")
     folder = "fixed" if mode == "fixed" else "variable"
     if lengths is None:
         maximum = MAX_LEN_FIXED if mode == "fixed" else MAX_LEN_VARIABLE
@@ -462,14 +465,18 @@ def stream_cases_and_write_files(
                             f")  {comment}\n"
                         )
                     case_counter += 1
-                path = pathlib.Path(
+                directory = pathlib.Path(
                     f"tests/typecheck/{impl}/decode/{folder}/len_{length}/"
-                    f"{FILENAME_PREFIX}{chunk_index:05d}.py"
                 )
-                path.parent.mkdir(parents=True, exist_ok=True)
-                with path.open("w") as output:
-                    output.write(HEADER_ABI if impl == "abi" else HEADER_CODEC)
-                    output.writelines(chunk_lines)
+                directory.mkdir(parents=True, exist_ok=True)
+                header = HEADER_ABI if impl == "abi" else HEADER_CODEC
+                file_size = assertions_per_file or CHUNK_SIZE
+                for part, offset in enumerate(range(0, len(chunk_lines), file_size)):
+                    suffix = "" if assertions_per_file is None else f"_{part:02d}"
+                    path = directory / f"{FILENAME_PREFIX}{chunk_index:05d}{suffix}.py"
+                    with path.open("w") as output:
+                        output.write(header)
+                        output.writelines(chunk_lines[offset : offset + file_size])
                 progress.update(1)
         case_counter = length_offset + NUM_LITERALS**length
         print(f"finished generating cases for length {length}")
@@ -509,6 +516,11 @@ def main():
         type=str,
         help="Comma-separated list of lengths to generate (e.g., 1,2,3,4)",
     )
+    parser.add_argument(
+        "--assertions-per-file",
+        type=int,
+        help="Split selected chunks into smaller files without changing the sample",
+    )
     args = parser.parse_args()
 
     impls = ["codec", "abi"] if args.impl == "both" else [args.impl]
@@ -526,6 +538,7 @@ def main():
                 sample_1_of_x=args.sample_1_of_x,
                 seed=args.seed,
                 lengths=lengths,
+                assertions_per_file=args.assertions_per_file,
             )
 
     print("Test generation complete.")

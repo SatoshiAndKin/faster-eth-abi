@@ -109,11 +109,6 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-} faster_eth_abi___exceptions___ParseErrorObject;
-
-typedef struct {
-    PyObject_HEAD
-    CPyVTableItem *vtable;
 } faster_eth_abi___exceptions___ABITypeErrorObject;
 
 typedef struct {
@@ -134,44 +129,46 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *___mypyc_self__;
+    vectorcallfunc vectorcall;
+} faster_eth_abi___exceptions_____str___3_ParseError_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    PyObject *m___mypyc_self__;
     PyObject *_expected_base;
     char _with_arrlist;
-    char _None;
+    char m_None;
     PyObject *_decorator;
 } faster_eth_abi___from_type_str___parse_type_str_envObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *___mypyc_self__;
-    PyObject *___mypyc_env__;
+    PyObject *m___mypyc_self__;
+    PyObject *m___mypyc_env__;
     PyObject *_old_from_type_str;
     PyObject *_new_from_type_str;
-    PyObject *_expected_base;
-    char _with_arrlist;
-    char _None;
-    PyObject *_decorator;
 } faster_eth_abi___from_type_str___decorator_parse_type_str_envObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
+    PyObject *m___mypyc_env__;
     vectorcallfunc vectorcall;
-    PyObject *___mypyc_env__;
 } faster_eth_abi___from_type_str___decorator_parse_type_str_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
+    PyObject *m___mypyc_env__;
     vectorcallfunc vectorcall;
-    PyObject *___mypyc_env__;
 } faster_eth_abi___from_type_str___new_from_type_str_parse_type_str_decorator_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *___mypyc_self__;
+    PyObject *m___mypyc_self__;
     PyObject *_old_from_type_str;
     PyObject *_new_from_type_str;
 } faster_eth_abi___from_type_str___parse_tuple_type_str_envObject;
@@ -179,23 +176,23 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
+    PyObject *m___mypyc_env__;
     vectorcallfunc vectorcall;
-    PyObject *___mypyc_env__;
 } faster_eth_abi___from_type_str___new_from_type_str_parse_tuple_type_str_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *__buffer;
-    CPyTagged __position;
-    PyObject *__frames;
-    CPyTagged __total_offset;
+    PyObject *m__buffer;
+    CPyTagged m__position;
+    PyObject *m__frames;
+    CPyTagged m__total_offset;
 } faster_eth_abi___io___ContextFramesBytesIOObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *__strategies;
+    PyObject *m__strategies;
 } faster_eth_abi___tools____strategies___StrategyRegistryObject;
 
 typedef struct {
@@ -208,17 +205,16 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *___mypyc_self__;
+    PyObject *m___mypyc_self__;
     PyObject *_scaling_factor;
     PyObject *_f;
-    CPyTagged _places;
 } faster_eth_abi___utils___numeric___scale_places_envObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
+    PyObject *m___mypyc_env__;
     vectorcallfunc vectorcall;
-    PyObject *___mypyc_env__;
 } faster_eth_abi___utils___numeric___f_scale_places_objObject;
 
 #endif

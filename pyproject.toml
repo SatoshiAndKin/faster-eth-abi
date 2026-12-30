@@ -2,13 +2,13 @@
 requires = [
 	"setuptools",
 	"wheel",
-	"mypy[mypyc]>=2.2.0,<=2.3.0",
-	"mypy_extensions==1.1.0",
+	"mypy[mypyc]==2.5.0",
+	"mypy_extensions==1.2.0",
 	# for all other system configurations, cchecksum is pinned and installed with faster-eth-utils
-	"cchecksum==0.4.5; platform_system == 'Linux' and python_version == '3.14' and platform_machine == 'i686'",
+	"cchecksum==0.6.0; platform_system == 'Linux' and python_version == '3.14' and platform_machine == 'i686'",
 	# pydantic-core (installed with faster-eth-utils and eth-abi)
 	# is unable to build on Python3.14 on 32-bit Linux distros
-	"faster-eth-utils==5.3.29; platform_system != 'Linux' or python_version != '3.14' or platform_machine != 'i686'",
+	"faster-eth-utils @ git+https://github.com/SatoshiAndKin/faster-eth-utils.git@ad11b34f63b75347eb540e2da4e81c6762146f9b ; platform_system != 'Linux' or python_version != '3.14' or platform_machine != 'i686'",
 	"eth-abi==5.2.0; platform_system != 'Linux' or python_version != '3.14' or platform_machine != 'i686'",
 	"eth-typing==5.2.1",
 	"parsimonious==0.10.0",
@@ -49,6 +49,11 @@ warn_unused_configs = true
 warn_unused_ignores = true
 disable_error_code = ["arg-type", "call-arg", "call-overload", "assignment", "operator", "union-attr"]
 
+# The generated decode overloads exceed mypy 2.5’s overlap-check budget.
+# Keep the consumer overload checks in tests/typecheck.
+[[tool.mypy.overrides]]
+module = "faster_eth_abi.codec"
+disable_error_code = ["performance-limit"]
 
 [tool.pydocstyle]
 # All error codes found here:
@@ -143,7 +148,7 @@ name = "Removals"
 showcontent = true
 
 [tool.bumpversion]
-current_version = "5.2.31"
+current_version = "5.2.32"
 parse = """
     (?P<major>\\d+)
     \\.(?P<minor>\\d+)
@@ -194,7 +199,7 @@ boundary_files = ["tests/typecheck/overload_boundaries.py"]
 "1" = 1
 "2" = 1
 "3" = 2
-"4" = 2
+"4" = 4
 
 [tool.consumer-mypy.settings]
 follow_imports = "silent"
