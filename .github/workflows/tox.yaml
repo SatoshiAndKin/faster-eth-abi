@@ -47,6 +47,7 @@ jobs:
         - '14'
         # PyO3 0.29 requires at least Python 3.14 for free-threaded builds.
         - 14t
+        - '15'
         installmode:
         - source
         - sdist

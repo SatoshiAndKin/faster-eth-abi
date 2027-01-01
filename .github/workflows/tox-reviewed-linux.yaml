@@ -20,7 +20,7 @@ jobs:
         - ubuntu-latest
         architecture:
         - x64
-        pyminor: ${{ fromJSON(github.event_name == 'push' && '["13"]' || '["10","11","12","13","14","14t"]') }}
+        pyminor: ${{ fromJSON(github.event_name == 'push' && '["13"]' || '["10","11","12","13","14","14t","15"]') }}
         installmode: ${{ fromJSON(github.event_name == 'push' && '["source"]' || '["source","sdist"]') }}
       max-parallel: ${{ github.event_name == 'schedule' && 4 || 1000 }}
     env:

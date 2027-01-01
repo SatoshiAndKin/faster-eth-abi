@@ -1,4 +1,5 @@
 import pytest
+import re
 
 from hypothesis import (
     example,
@@ -115,4 +116,5 @@ def test_get_abi_strategy_returns_no_strategy_for_invalid_type_strs(malformed_ty
 def test_get_abi_strategy_returns_certain_strategies_for_known_type_strings(
     type_str, strategy_repr
 ):
-    assert repr(get_abi_strategy(type_str)) == strategy_repr
+    actual = repr(get_abi_strategy(type_str))
+    assert re.sub(r"(?<=\d)_(?=\d)", "", actual) == strategy_repr
